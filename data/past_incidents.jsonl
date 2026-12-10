@@ -1,0 +1,9 @@
+{"symptom": "Java compilation fails with cannot find symbol after a method was renamed", "category": "code", "fix": "Update callers to the new method name or restore the old method; run mvn compile locally before pushing."}
+{"symptom": "Unit test assertion fails right after a commit changed business logic", "category": "code", "fix": "Compare the commit diff with the test expectation; fix the logic, or update the test if the behaviour change was intended."}
+{"symptom": "TypeScript error: property does not exist on type after a type definition changed", "category": "code", "fix": "Extend the type definition (for example declaration merging for Session) or use the correct property name."}
+{"symptom": "Jenkins agent killed by OOM killer, Gradle daemon disappeared", "category": "infra", "fix": "Raise agent memory or set org.gradle.jvmargs=-Xmx2g; move heavy builds to the large-agent pool."}
+{"symptom": "No space left on device on Jenkins build agent", "category": "infra", "fix": "Clean old workspaces (wsCleanup), prune Docker images, add disk-usage alerts on agents."}
+{"symptom": "kubectl cannot reach cluster API server, i/o timeout", "category": "infra", "fix": "Check cluster health and the network route from agents; retry the deploy after the platform team confirms the API server is up."}
+{"symptom": "npm ERESOLVE peer dependency conflict after upgrading React", "category": "dependency", "fix": "Upgrade the library to a version that supports the new React, or pin React back; avoid --legacy-peer-deps in CI."}
+{"symptom": "pip cannot find a pinned package version that does not exist", "category": "dependency", "fix": "Pin to an existing released version; add a check that the version is published before merging bot PRs."}
+{"symptom": "Maven SNAPSHOT dependency missing from internal Nexus", "category": "dependency", "fix": "Publish the SNAPSHOT from the upstream project's pipeline, or depend on the latest released version."}
